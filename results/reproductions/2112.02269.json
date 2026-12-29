@@ -1,0 +1,48 @@
+{
+ "paper": "arXiv:2112.02269",
+ "inputs": {
+  "sizes": [
+   1.0,
+   2.0,
+   5.0,
+   10.0,
+   20.0,
+   50.0
+  ],
+  "ratios": [
+   0.4,
+   0.25,
+   0.19,
+   0.1,
+   0.05,
+   0.01
+  ],
+  "lam": 1800.0,
+  "sigma": 50.0,
+  "eta": 1e-05,
+  "phi": 0.1,
+  "k": 0.005,
+  "gamma": 0.002
+ },
+ "max_turnover_eur_bn": 31.319999999999997,
+ "by_gamma": {
+  "0.002": {
+   "A": 0.0037016814790884855,
+   "tob_spread_less_sensitive": 0.5454754503561824,
+   "tob_spread_price_sensitive": 0.26390583331718265,
+   "turnover_eur_bn_per_day": 9.776666666666667,
+   "internalisation": 0.9988755935579823,
+   "inventory_efold_minutes": 5.038888888888889,
+   "fills": 5041.666666666667
+  },
+  "0.01": {
+   "A": 0.008277211418293821,
+   "tob_spread_less_sensitive": 0.5522931254634513,
+   "tob_spread_price_sensitive": 0.26870363108938833,
+   "turnover_eur_bn_per_day": 7.788833333333334,
+   "internalisation": 0.9451560459021394,
+   "inventory_efold_minutes": 2.138888888888889,
+   "fills": 4696.666666666667
+  }
+ }
+}

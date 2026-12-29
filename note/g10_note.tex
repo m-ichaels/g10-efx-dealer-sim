@@ -1,0 +1,57 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.4cm,top=1.1cm,bottom=1.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs,graphicx,caption,xcolor,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=footnotesize,labelfont=bf,labelsep=period,skip=3pt}
+\captionsetup[table]{position=top,skip=2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\pagestyle{empty}
+% every sentence with a number comes from note/text.tex, written by scripts/build_docs.py from the results files
+\input{text.tex}
+
+\begin{document}
+
+{\large\bfseries \noteTitle}\\[2pt]
+Michael Sharp \hfill \noteDate
+
+\summaryText
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth]{../results/note/note_figure.pdf}
+\caption{\figCaption}
+\end{figure}
+
+\textbf{1.\ \findOneHead} \findOne
+
+\textbf{2.\ \findTwoHead} \findTwo
+
+\textbf{3.\ \findThreeHead} \findThree
+
+\vspace{2pt}
+{\centering\footnotesize\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{0.95}
+\captionof{table}{\tabCaption}
+\compTable\par}
+
+\clearpage
+\textbf{4.\ \findFourHead} \findFour
+
+\vspace{2pt}
+{\centering\footnotesize\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{0.95}
+\captionof{table}{\tabTwoCaption}
+\fullTable\par}
+
+\vspace{6pt}
+{\footnotesize\setlength{\parskip}{2.5pt}\sloppy
+\textbf{Data and desk.} \dataText
+
+\textbf{Test and limits.} \testText
+
+\textbf{Checks.} \checksText
+
+\textbf{References.} \refText\par}
+
+\end{document}

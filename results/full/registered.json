@@ -1,0 +1,41 @@
+{
+ "registered": {
+  "C8, registered comparator": {
+   "n_days": 60,
+   "mean": 305.3988131783353,
+   "se": 50.44285054833949,
+   "t": 6.054352794469276,
+   "p": 1.0504731994846561e-07,
+   "a": "memory-aware quoting (Hawkes state) (c8-memory)",
+   "b": "multi-currency optimal (apr-jun)",
+   "mean_usd_k": 30.53988131783353,
+   "se_usd_k": 5.044285054833949
+  },
+  "C10, registered comparator": {
+   "n_days": 60,
+   "mean": 270.16929205322856,
+   "se": 46.05089844926598,
+   "t": 5.8667539863716796,
+   "p": 2.1495404397461835e-07,
+   "a": "hit-ratio targeting (c10-hit-ratio)",
+   "b": "multi-currency optimal (c10-hit-ratio)",
+   "mean_usd_k": 27.016929205322857,
+   "se_usd_k": 4.6050898449265985
+  },
+  "C11, registered comparator": {
+   "n_days": 60,
+   "mean": -67.1531538403685,
+   "se": 134.35497959232492,
+   "t": -0.4998188682260397,
+   "p": 0.6190616459750733,
+   "a": "policy search (cross-entropy, residuals of C3) (c11-policy-search)",
+   "b": "multi-currency optimal (apr-jun)",
+   "mean_usd_k": -6.715315384036851,
+   "se_usd_k": 13.435497959232492
+  }
+ },
+ "same_policy_max_abs_diff": {
+  "tier adverse selection (C3) (c8-memory) vs multi-currency + tier adverse selection (apr-jun)": 0.0,
+  "tier adverse selection (C3) (c11-policy-search) vs multi-currency + tier adverse selection (apr-jun)": 0.0
+ }
+}

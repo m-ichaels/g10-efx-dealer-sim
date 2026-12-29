@@ -1,0 +1,322 @@
+{
+ "days": 60,
+ "currencies": [
+  "EUR",
+  "JPY",
+  "GBP",
+  "AUD",
+  "CAD",
+  "CHF",
+  "NZD",
+  "NOK",
+  "SEK"
+ ],
+ "sizes_usd_m": [
+  100.0,
+  500.0
+ ],
+ "attribution_max_error_usd_m": 2.5185409313621676e-13,
+ "pre_exposure_within_limit": true,
+ "cells": {
+  "base (C6 world) | 100 | in the window": {
+   "client_impact_bp": 0.4480853218131772,
+   "desk_pnl_bp": -0.48703101943849886,
+   "desk_pnl_sd_bp": 0.43726127071023646,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.935116341251699,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "base (C6 world) | 100 | pre-hedge 25%": {
+   "client_impact_bp": 0.34879604423048755,
+   "desk_pnl_bp": -0.42189777668067047,
+   "desk_pnl_sd_bp": 1.6509827215163024,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.7706938209111545,
+   "pre_exposure_usd_m": 25.000000000000007,
+   "client_vs_window_bp": -0.09928927758268963,
+   "client_vs_window_se_bp": 0.002263715230785269
+  },
+  "base (C6 world) | 100 | pre-hedge 50%": {
+   "client_impact_bp": 0.25019487719824407,
+   "desk_pnl_bp": -0.4266077318797109,
+   "desk_pnl_sd_bp": 3.2031250747282307,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.6768026090779393,
+   "pre_exposure_usd_m": 50.000000000000014,
+   "client_vs_window_bp": -0.1978904446149332,
+   "client_vs_window_se_bp": 0.00441007884590405
+  },
+  "base (C6 world) | 100 | pre-hedge 100%": {
+   "client_impact_bp": 0.0516460380252762,
+   "desk_pnl_bp": -0.6489680729082471,
+   "desk_pnl_sd_bp": 6.356230404887531,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.7006141109334967,
+   "pre_exposure_usd_m": 100.00000000000003,
+   "client_vs_window_bp": -0.3964392837879011,
+   "client_vs_window_se_bp": 0.00864485338516276
+  },
+  "base (C6 world) | 100 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -0.7775323662681215,
+   "desk_pnl_sd_bp": 3.754280207277462,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.7775323662680941,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -0.44808532181317723,
+   "client_vs_window_se_bp": 0.008651291175908215
+  },
+  "base (C6 world) | 500 | in the window": {
+   "client_impact_bp": 2.272228178794951,
+   "desk_pnl_bp": -0.4139294703174035,
+   "desk_pnl_sd_bp": 0.45009539200672044,
+   "market_move_bp": 0.0,
+   "execution_bp": -2.68615764911237,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "base (C6 world) | 500 | pre-hedge 25%": {
+   "client_impact_bp": 1.751595124551169,
+   "desk_pnl_bp": -0.09216031414687602,
+   "desk_pnl_sd_bp": 1.6569570406329805,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.8437554386980541,
+   "pre_exposure_usd_m": 124.99999999999997,
+   "client_vs_window_bp": -0.5206330542437825,
+   "client_vs_window_se_bp": 0.011718856066289064
+  },
+  "base (C6 world) | 500 | pre-hedge 50%": {
+   "client_impact_bp": 1.2484686141596133,
+   "desk_pnl_bp": -0.10554115666071683,
+   "desk_pnl_sd_bp": 3.203728339560989,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.3540097708203849,
+   "pre_exposure_usd_m": 249.99999999999994,
+   "client_vs_window_bp": -1.0237595646353377,
+   "client_vs_window_se_bp": 0.02190837227300013
+  },
+  "base (C6 world) | 500 | pre-hedge 100%": {
+   "client_impact_bp": 0.2607370281837933,
+   "desk_pnl_bp": -1.1717510344912132,
+   "desk_pnl_sd_bp": 6.391984251671631,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.4324880626749854,
+   "pre_exposure_usd_m": 499.9999999999999,
+   "client_vs_window_bp": -2.0114911506111577,
+   "client_vs_window_se_bp": 0.04207066168498228
+  },
+  "base (C6 world) | 500 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -1.8171418696604293,
+   "desk_pnl_sd_bp": 3.8851848166303267,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.8171418696604291,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -2.2722281787949514,
+   "client_vs_window_se_bp": 0.04402337585915806
+  },
+  "slow decay (100 a day) | 100 | in the window": {
+   "client_impact_bp": 0.9309725910804509,
+   "desk_pnl_bp": -0.5084288430997534,
+   "desk_pnl_sd_bp": 0.4716648840245626,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.4394014341801793,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "slow decay (100 a day) | 100 | pre-hedge 25%": {
+   "client_impact_bp": 0.9757113247782193,
+   "desk_pnl_bp": -0.3120115564290363,
+   "desk_pnl_sd_bp": 1.6557001849429465,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.28772288120725,
+   "pre_exposure_usd_m": 25.000000000000007,
+   "client_vs_window_bp": 0.04473873369776825,
+   "client_vs_window_se_bp": 0.0030683185602157124
+  },
+  "slow decay (100 a day) | 100 | pre-hedge 50%": {
+   "client_impact_bp": 1.0230421536912777,
+   "desk_pnl_bp": -0.18825784698073014,
+   "desk_pnl_sd_bp": 3.2022429698674646,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.2113000006720644,
+   "pre_exposure_usd_m": 50.000000000000014,
+   "client_vs_window_bp": 0.09206956261082672,
+   "client_vs_window_se_bp": 0.0060425029959550675
+  },
+  "slow decay (100 a day) | 100 | pre-hedge 100%": {
+   "client_impact_bp": 1.1061876061243303,
+   "desk_pnl_bp": -0.17803365079059416,
+   "desk_pnl_sd_bp": 6.348988438992113,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.2842212569149287,
+   "pre_exposure_usd_m": 100.00000000000003,
+   "client_vs_window_bp": 0.1752150150438793,
+   "client_vs_window_se_bp": 0.013805887441245434
+  },
+  "slow decay (100 a day) | 100 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -1.3647907598693576,
+   "desk_pnl_sd_bp": 3.81547220222916,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.3647907598693716,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -0.9309725910804509,
+   "client_vs_window_se_bp": 0.01965318170493364
+  },
+  "slow decay (100 a day) | 500 | in the window": {
+   "client_impact_bp": 4.738664744964193,
+   "desk_pnl_bp": -0.4689183687905646,
+   "desk_pnl_sd_bp": 0.7436342027375035,
+   "market_move_bp": 0.0,
+   "execution_bp": -5.207583113754772,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "slow decay (100 a day) | 500 | pre-hedge 25%": {
+   "client_impact_bp": 4.914574652647714,
+   "desk_pnl_bp": 0.48567391246919134,
+   "desk_pnl_sd_bp": 1.7544015739940488,
+   "market_move_bp": 0.0,
+   "execution_bp": -4.4289007401785305,
+   "pre_exposure_usd_m": 124.99999999999997,
+   "client_vs_window_bp": 0.17590990768351997,
+   "client_vs_window_se_bp": 0.005813118890953666
+  },
+  "slow decay (100 a day) | 500 | pre-hedge 50%": {
+   "client_impact_bp": 5.107518341795267,
+   "desk_pnl_bp": 1.0810216130042534,
+   "desk_pnl_sd_bp": 3.3021908090092054,
+   "market_move_bp": 0.0,
+   "execution_bp": -4.026496728791013,
+   "pre_exposure_usd_m": 249.99999999999994,
+   "client_vs_window_bp": 0.3688535968310737,
+   "client_vs_window_se_bp": 0.010729983609191498
+  },
+  "slow decay (100 a day) | 500 | pre-hedge 100%": {
+   "client_impact_bp": 5.5399443456378314,
+   "desk_pnl_bp": 1.1894205530557027,
+   "desk_pnl_sd_bp": 6.409794219999887,
+   "market_move_bp": 0.0,
+   "execution_bp": -4.350523792582149,
+   "pre_exposure_usd_m": 499.9999999999999,
+   "client_vs_window_bp": 0.801279600673638,
+   "client_vs_window_se_bp": 0.02771084339693454
+  },
+  "slow decay (100 a day) | 500 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -4.753433837666819,
+   "desk_pnl_sd_bp": 4.73167002700865,
+   "market_move_bp": 0.0,
+   "execution_bp": -4.753433837666817,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -4.738664744964195,
+   "client_vs_window_se_bp": 0.08661529260690184
+  },
+  "30% permanent | 100 | in the window": {
+   "client_impact_bp": 0.624346151937153,
+   "desk_pnl_bp": -0.4956892236708549,
+   "desk_pnl_sd_bp": 0.4469772304853026,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.1200353756080055,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "30% permanent | 100 | pre-hedge 25%": {
+   "client_impact_bp": 0.6381340640317645,
+   "desk_pnl_bp": -0.36832683971965313,
+   "desk_pnl_sd_bp": 1.651272441228842,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.0064609037514056,
+   "pre_exposure_usd_m": 25.000000000000007,
+   "client_vs_window_bp": 0.013787912094611547,
+   "client_vs_window_se_bp": 0.0018531801705682425
+  },
+  "30% permanent | 100 | pre-hedge 50%": {
+   "client_impact_bp": 0.6482959989252918,
+   "desk_pnl_bp": -0.29396192665240606,
+   "desk_pnl_sd_bp": 3.2018868876014577,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.9422579255776687,
+   "pre_exposure_usd_m": 50.000000000000014,
+   "client_vs_window_bp": 0.02394984698813873,
+   "client_vs_window_se_bp": 0.0038702969201746735
+  },
+  "30% permanent | 100 | pre-hedge 100%": {
+   "client_impact_bp": 0.6687758936312906,
+   "desk_pnl_bp": -0.2931905566474774,
+   "desk_pnl_sd_bp": 6.346806608842612,
+   "market_move_bp": 0.0,
+   "execution_bp": -0.9619664502787794,
+   "pre_exposure_usd_m": 100.00000000000003,
+   "client_vs_window_bp": 0.044429741694137624,
+   "client_vs_window_se_bp": 0.008236896410716505
+  },
+  "30% permanent | 100 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -1.0157793704782647,
+   "desk_pnl_sd_bp": 3.775010804424211,
+   "market_move_bp": 0.0,
+   "execution_bp": -1.0157793704782305,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -0.6243461519371531,
+   "client_vs_window_se_bp": 0.01297311557628485
+  },
+  "30% permanent | 500 | in the window": {
+   "client_impact_bp": 3.190693875193826,
+   "desk_pnl_bp": -0.42005894570007424,
+   "desk_pnl_sd_bp": 0.5634890937289361,
+   "market_move_bp": 0.0,
+   "execution_bp": -3.6107528208939046,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": 0.0,
+   "client_vs_window_se_bp": 0.0
+  },
+  "30% permanent | 500 | pre-hedge 25%": {
+   "client_impact_bp": 3.204595341151418,
+   "desk_pnl_bp": 0.1820044882521272,
+   "desk_pnl_sd_bp": 1.690863613614271,
+   "market_move_bp": 0.0,
+   "execution_bp": -3.0225908528992873,
+   "pre_exposure_usd_m": 124.99999999999997,
+   "client_vs_window_bp": 0.013901465957592266,
+   "client_vs_window_se_bp": 0.004465777411346909
+  },
+  "30% permanent | 500 | pre-hedge 50%": {
+   "client_impact_bp": 3.2375352203092542,
+   "desk_pnl_bp": 0.5562488669902534,
+   "desk_pnl_sd_bp": 3.2426273067566833,
+   "market_move_bp": 0.0,
+   "execution_bp": -2.6812863533189844,
+   "pre_exposure_usd_m": 249.99999999999994,
+   "client_vs_window_bp": 0.046841345115428146,
+   "client_vs_window_se_bp": 0.009106501115931045
+  },
+  "30% permanent | 500 | pre-hedge 100%": {
+   "client_impact_bp": 3.3442972817589838,
+   "desk_pnl_bp": 0.6050475223576549,
+   "desk_pnl_sd_bp": 6.3624667617654325,
+   "market_move_bp": 0.0,
+   "execution_bp": -2.739249759401363,
+   "pre_exposure_usd_m": 499.9999999999999,
+   "client_vs_window_bp": 0.15360340656515808,
+   "client_vs_window_se_bp": 0.020826418757416282
+  },
+  "30% permanent | 500 | after the window": {
+   "client_impact_bp": 0.0,
+   "desk_pnl_bp": -3.008376890711144,
+   "desk_pnl_sd_bp": 4.154269874027058,
+   "market_move_bp": 0.0,
+   "execution_bp": -3.008376890711106,
+   "pre_exposure_usd_m": 0.0,
+   "client_vs_window_bp": -3.190693875193826,
+   "client_vs_window_se_bp": 0.06196569998841767
+  }
+ }
+}

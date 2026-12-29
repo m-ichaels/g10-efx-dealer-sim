@@ -1,0 +1,10 @@
+[project]
+name = "g10desk"
+version = "0.1.0"
+description = "Research simulation of a G10 eFX dealer desk on public market data with simulated client flow"
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

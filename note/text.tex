@@ -1,0 +1,93 @@
+% written by scripts/build_docs.py from the results files; do not edit
+\newcommand{\noteTitle}{A simulated G10 eFX desk: the dealer frontier on one harness}
+\newcommand{\noteDate}{November 2026}
+\newcommand{\summaryText}{A G10 eFX dealer desk (nine currencies, 16 pairs, six client tiers) runs on every trading
+day of April--June 2026 on real ticks, with client flow simulated from published calibrations. The current dealer rules
+run as policies on one harness, on the same simulated clients, with comparisons fixed in advance and corrected for
+multiple testing. Optimal skew and hedging earn $+666.9\pm25.6$ thousand USD a day more than back-to-back
+hedging, tier pricing adds $+30.5\pm5.0$, a 100\,ms last look $+137.6\pm28.1$; two published rules fail in this regime. All
+P\&L comes from simulated client flow.}
+\newcommand{\figCaption}{(a) Pre-registered comparisons, A minus B, 95\% intervals; coloured: survives Holm's
+correction. (b) Cumulative P\&L, mean of 4 client streams a day. (c) Mean daily P\&L against risk carried
+(1-hour standard deviation of the book).}
+\newcommand{\findOneHead}{Internalisation with optimal skew carries most of the value; the multi-currency book buys
+risk rather than P\&L.}
+\newcommand{\findOne}{Against back-to-back, the multi-currency rule earns $+666.9\pm25.6$ thousand USD a day and internalises
+83\% of client risk (Fig.~1b). Against pricing each currency alone: $+17.2\pm8.7$ thousand USD a day, not significant, with risk carried down from
+61.0 to 57.5 thousand USD and the daily P\&L SD from 105.2 to 96.4 thousand
+(Fig.~1c).}
+\newcommand{\findTwoHead}{Pricing the information in the flow pays; acting on noisy estimates of it does not.}
+\newcommand{\findTwo}{Charging each tier its walk-forward adverse move adds $+30.5\pm5.0$ thousand USD a day. A symmetric 100\,ms last look
+adds $+137.6\pm28.1$ thousand USD a day; optimising its tolerance under rejection feedback, $-6.5\pm3.5$ thousand USD a day, not significant. Learning each client's toxicity
+online and hedging flagged fills at once: $-25.3\pm6.0$ thousand USD a day, a loss; the gate cuts inventory losses by 22.5 thousand USD a
+day but pays 41.4 thousand more in hedging, while pricing with each client's true informed share gains
+$17.3\pm3.2$ thousand over C3. The desk's own fills as a drift signal (C9): $-0.1\pm1.1$ thousand USD a day, not significant. A flat ladder for
+skew-reading hedge funds, in a world where they read it: $-2.8\pm6.5$ thousand USD a day ($p=0.66$, exploratory, outside Holm's correction).}
+\newcommand{\findThreeHead}{Frontier rules need their regime.}
+\newcommand{\findThree}{arXiv:2601.13421's stationary impact-aware hedge needs the desk's inventory aversion to exceed
+its own impact net of decay, $2A>k(1-B_0)$; at the risk aversion fixed for 80\% internalisation, $k(1-B_0)/2A$ has
+medians of 1.6--3.2 across currencies on every day, and the hedge diverges (C6); without the self-marking term
+it gains $+1.62\pm0.60$ thousand USD a day ($p=0.0091$, exploratory). Quoting from the Hawkes state
+gives $-0.00033\pm0.00072$ thousand USD a day, not significant (C8) and hit-ratio targeting $-0.5\pm1.3$ thousand USD a day, not significant (C10). A walk-forward search over the rule's residuals
+gives $-37.3\pm11.7$ thousand USD a day, a loss (C11) after raising its value on six training days a month by 9--16\%: overfitting.}
+\newcommand{\tabCaption}{Pre-registered comparisons: mean daily P\&L difference, A minus B, $\pm$ one SE; two-sided
+$p$; verdict after Holm's correction.}
+\newcommand{\compTable}{\begin{tabular}{@{}llccl@{}}\toprule
+ & comparison, A against B & thousand USD a day & $p$ & Holm \\\midrule
+C1 & multi-currency risk against each currency alone & $\phantom{-}17.2\pm8.7$ & $p=0.053$ & -- \\
+C2 & optimal skew and hedging against back-to-back & $\phantom{-}666.9\pm25.6$ & $p<0.001$ & A beats B \\
+C3 & each tier's adverse selection priced, against not & $\phantom{-}30.5\pm5.0$ & $p<0.001$ & A beats B \\
+C4 & symmetric last look (100\,ms) against none & $\phantom{-}137.6\pm28.1$ & $p<0.001$ & A beats B \\
+C5 & last-look tolerance optimised against fixed (reputation world) & $-6.5\pm3.5$ & $p=0.07$ & -- \\
+C6 & impact-aware hedging against impact-blind & \multicolumn{3}{c}{invalid: P\&L diverged} \\
+C7 & client toxicity learnt, flagged fills hedged at once, against C3 & $-25.3\pm6.0$ & $p<0.001$ & B beats A \\
+C8 & quotes from the Hawkes state against C3 & $-0.00033\pm0.00072$ & $p=0.65$ & -- \\
+C9 & the desk's own fills as a signal against C3 & $-0.1\pm1.1$ & $p=0.91$ & -- \\
+C10 & hit-ratio targeting against C3 (win-ratio world) & $-0.5\pm1.3$ & $p=0.7$ & -- \\
+C11 & walk-forward search over C3's residuals against C3 & $-37.3\pm11.7$ & $p=0.0023$ & B beats A \\
+\bottomrule\end{tabular}}
+\newcommand{\findFourHead}{The papers' methods in full: one of 9 beat the rule they replace, three lose.}
+\newcommand{\findFour}{Opened after the first family's results, each method the first family simplified runs here as
+published against the policy it was tested against, registered before its run, with Holm's correction within this
+family (Table~2). The Volterra-Riccati rule along each tier's Hawkes forecast: $-0.027\pm0.018$ thousand USD a day, not significant (F8); with the paper's
+state feedback and covariance correction: $-0.025\pm0.018$ thousand USD a day, not significant (F8b). Under a seasonal covariance forecast (HAR-RV levels, an
+FFF intraday pattern, hourly correlations), multi-currency against single-currency: $+16.0\pm7.1$ thousand USD a day, not significant (F1); against the
+pooled forecast: $+3.4\pm3.6$ thousand USD a day, not significant (F1s). arXiv:2601.13421's HJB solved numerically, impact-aware against blind:
+$+7.0\pm1.3$ thousand USD a day (F6). arXiv:2603.07752's joint quote and tolerance with reputation values: $+4.5\pm2.3$ thousand USD a day, not significant (F5).
+arXiv:2401.05257's broker hedging on filtered informed flow: $-207.4\pm19.3$ thousand USD a day, a loss (F9). arXiv:2407.04510's unwinding of
+filtered toxic inflow: $-64.0\pm6.4$ thousand USD a day, a loss (F7). PPO with arXiv:2610.16524's Hawkes-structured network: $-229.6\pm13.3$ thousand USD a day, a loss
+(F11).}
+\newcommand{\tabTwoCaption}{Second family, the papers' methods in full: mean daily P\&L difference, A minus B, $\pm$
+one SE; two-sided $p$; verdict after Holm's correction within the family.}
+\newcommand{\fullTable}{\begin{tabular}{@{}llccl@{}}\toprule
+ & comparison, A against B & thousand USD a day & $p$ & Holm \\\midrule
+F8 & Volterra-Riccati quotes (2608.02002, eq.~32) against C3 & $-0.027\pm0.018$ & $p=0.12$ & -- \\
+F8b & the same, state feedback and covariance correction (eq.~44) & $-0.025\pm0.018$ & $p=0.18$ & -- \\
+F1 & C1 under a seasonal covariance forecast & $\phantom{-}16.0\pm7.1$ & $p=0.029$ & -- \\
+F1s & seasonal forecast against pooled, multi-currency & $\phantom{-}3.4\pm3.6$ & $p=0.35$ & -- \\
+F6 & C6 by the numerical HJB (2601.13421, eq.~11) & $\phantom{-}7.0\pm1.3$ & $p<0.001$ & A beats B \\
+F5 & C5 by the HJB quote, tolerance and reputation value & $\phantom{-}4.5\pm2.3$ & $p=0.057$ & -- \\
+F9 & broker hedging on filtered informed flow (2401.05257) & $-207.4\pm19.3$ & $p<0.001$ & B beats A \\
+F7 & optimal unwind of filtered toxic inflow (2407.04510) & $-64.0\pm6.4$ & $p<0.001$ & B beats A \\
+F11 & PPO with a Hawkes-structured network (2610.16524) & $-229.6\pm13.3$ & $p<0.001$ & B beats A \\
+\bottomrule\end{tabular}}
+\newcommand{\dataText}{histdata.com ticks, 16 G10 pairs, November 2025--October 2026, with the clock offset measured
+for each trading week (then equal to Dukascopy tick for tick); primary sample April--June 2026 (millisecond stamps; whole seconds on 29 and 30 June, without which no Holm verdict changes).
+Six simulated tiers with Hawkes arrivals, size ladders and logistic hit curves, calibrated to BIS 2025 (1\% desk share)
+and arXiv:2112.02269; informed shares after Menkhoff et al.\ and Ranaldo and Somogyi. Value function quadratic in nine
+currency positions; closed-form quotes; dead-zone hedging on a retail ECN's spreads.}
+\newcommand{\testText}{Day-level paired $t$-tests, Holm at 5\%; walk-forward calibration on 20 days; risk aversion
+0.0325, fixed beforehand for 80\% internalisation; registered in docs/prereg.md. Limits: simulated flow; a retail
+ECN as hedge venue; one quarter of millisecond data; C8 and C11 simplify the papers' methods, and C8, C10 and C11 are
+compared with C3's policy (registered comparators reported separately); the second family (Table~2) runs those
+methods in full.}
+\newcommand{\checksText}{Quotes against a grid search; the Riccati solution solves the HJB; arXiv:2112.02269's EURUSD
+spreads 0.545 and 0.264 bp (printed 0.55, 0.26); P\&L against a cash ledger to $10^{-10}$; C1, C3 and C4
+keep their sign in 9 of 9, 9 of 9 and 9 of 9 robustness runs; arXiv:2512.04603's execution
+boundaries rebuilt within one unit at 82 of 82 points; the 1-hour 99\% VaR is exceeded in 2.47\% of
+hours (Kupiec $p$ = $2.7\times10^{-11}$).}
+\newcommand{\refText}{Gu\'eant, arXiv:1605.01862; Bergault, Evangelista, Gu\'eant, Vieira, 1810.04383; Barzykin,
+Bergault, Gu\'eant, 2106.06974, 2112.02269, 2207.04100; the rules tested, arXiv 2601.13421, 2603.07752, 2604.20406,
+2607.11328, 2608.02002, 2407.04510, 2401.05257, 2610.16524, 2508.20225, 2512.04603; Corsi, JFEC 2009; Andersen,
+Bollerslev, NBER WP 5783; BIS Triennial Survey 2025; Menkhoff et al., BIS WP 405; Ranaldo, Somogyi, St.\ Gallen WP
+2018/20.}
